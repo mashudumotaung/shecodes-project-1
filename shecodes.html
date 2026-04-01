@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Heritage Kitchen | Traditional Flavors</title>
+    <style>
+        /* CSS Properties: margin, padding, background, transition, box-shadow */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background: #252525;
+            border: 1px solid #333;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Typography: font-size, font-weight, color */
+        h1 {
+            font-size: 3rem;
+            color: #8064e9;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-bottom: 2px solid #8064e9;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        span {
+            color: #8064e9;
+            font-weight: bold;
+        }
+
+        .hero-img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 20px 0;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Button Styling: transition, border, background */
+        button {
+            background: linear-gradient(90deg, #8064e9, #a389f4);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.2s, box-shadow 0.2s;
+            display: block;
+            margin: 30px auto;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            box-shadow: 0 0 15px rgba(128, 100, 233, 0.4);
+        }
+
+        a {
+            color: #a389f4;
+            text-decoration: none;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #444;
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>The Heritage <span>Kitchen</span></h1>
+        <p style="text-align: center;"><em>Experience the soul of traditional African cuisine.</em></p>
+        
+        <br>
+
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Traditional Food" class="hero-img">
+
+        <hr>
+
+        <h2>Our Passion</h2>
+        <p>
+            Cooking is more than just preparing a meal; it is about <strong>preserving history</strong>. 
+            At The Heritage Kitchen, we celebrate the rich flavors and spices that have been passed down 
+            through generations.
+        </p>
+
+        <button id="joinButton">Join Our Cooking Community</button>
+
+        <hr>
+
+        <div style="text-align: center;">
+            <p>Coded by <strong>Mash</strong></p>
+            <a href="#">View More Projects</a>
+        </div>
+    </div>
+
+    <script>
+        // JS Functionalities: let, event, prompt, if, else, alert
+        let joinBtn = document.getElementById('joinButton');
+
+        joinBtn.addEventListener('click', function() {
+            let name = prompt("What is your name, chef?");
+            
+            if (name !== null && name !== "") {
+                let favoriteDish = prompt("What is your favorite traditional dish?");
+                
+                if (favoriteDish !== null && favoriteDish !== "") {
+                    alert("Welcome to the kitchen, " + name + "! We'll send you some amazing " + favoriteDish + " recipes soon.");
+                } else {
+                    alert("Welcome, " + name + "! Let's get cooking.");
+                }
+            } else {
+                alert("Don't be shy! Refresh the page to join our community.");
+            }
+        });
+    </script>
+
+</body>
+</html>
